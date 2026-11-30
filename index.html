@@ -5,139 +5,172 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>わんこと暮らしナビ｜犬を飼う費用・ペット保険・ドッグフードの選び方</title>
 <meta name="description" content="犬を飼う費用、ペット保険の選び方、ドッグフードの選び方、子犬お迎え準備、犬との防災まで。犬との暮らしに必要なお金と知識をわかりやすくまとめました。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F3FAF5] text-stone-800 antialiased">
-
-<header class="bg-white border-b border-emerald-100 sticky top-0 z-40">
-<div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-<a href="index.html" class="font-bold text-lg text-stone-800">わんこと暮らし<span class="text-emerald-600">ナビ</span></a>
-<nav class="text-sm space-x-4">
-<a href="#articles" class="text-stone-600 hover:text-emerald-700">記事一覧</a>
-<a href="privacy.html" class="text-stone-600 hover:text-emerald-700">運営者情報</a>
+<body>
+<div class="progress" id="progress"></div>
+<header class="masthead">
+<div class="mast-top"><span>わんこ暮らし編集部が運営</span><span>WANKO KURASHI NAVI</span></div>
+<div class="mast-rule"></div>
+<div class="mast-title">
+<a href="index.html" class="logo-big">わんこと暮らし<span class="accent">ナビ</span></a>
+<p class="mast-tag">犬を飼う費用、ペット保険の選び方、ドッグフードの選び方、子犬お迎え準備、犬との防災まで。犬との暮らしに必要なお金と知識をわかりやすくまとめました。</p>
+</div>
+<div class="mast-double"></div>
+<nav class="mast-nav">
+<a href="#articles">記事一覧</a>
+<a href="#categories">カテゴリから探す</a>
+<a href="privacy.html">運営者情報</a>
 </nav>
-</div>
 </header>
-
-<section class="max-w-4xl mx-auto px-4 pt-10 pb-6 text-center">
-<p class="inline-block bg-emerald-600 text-white text-sm font-bold px-4 py-1 rounded-full">犬との暮らしの「お金」と「備え」</p>
-<h1 class="text-3xl sm:text-4xl font-bold mt-4 leading-snug">犬を迎える前に、知っておきたい。<br>費用・保険・ごはん・防災をまとめました</h1>
-<p class="text-stone-600 mt-4 leading-relaxed">犬にかかる費用は、フードや日用品だけではありません。医療費や保険、防災の備えまで――。<br>このサイトでは、犬との暮らしに必要なお金と知識を、初めての人にもわかりやすく解説します。</p>
+<main class="wrap">
+<section class="lead">
+<p class="lead-kicker">最新記事 ─ 季節のケア</p>
+<div class="lead-grid">
+<div>
+<h2><a href="fuyu-heya.html">犬の冬の室内環境｜温度・湿度・乾燥対策の目安</a></h2>
+<p class="excerpt">暖房で崩れやすい温度と湿度のバランス。目安の数字と犬の様子の見方、暖房器具の安全対策を整理しました。</p>
+<p class="meta"><span>2026年11月29日公開</span><span>わんこ暮らし編集部</span></p>
+<a href="fuyu-heya.html" class="btn">記事を読む →</a>
+</div>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/3860313/pexels-photo-3860313.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="犬の冬の室内環境｜温度・湿度・乾燥対策の目安のイメージ">
+<figcaption>Photo: Tanya Gorelova / Pexels</figcaption>
+</figure>
+</div>
 </section>
-
-<main id="articles" class="max-w-4xl mx-auto px-4 pb-16">
-<h2 class="text-xl font-bold border-l-4 border-emerald-600 pl-3 mb-5">記事一覧</h2>
-<div class="grid sm:grid-cols-2 gap-5">
-
-<a href="fuyu-heya.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">季節のケア</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">犬の冬の室内環境｜温度・湿度・乾燥対策の目安</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">暖房で崩れやすい温度と湿度のバランス。目安の数字と犬の様子の見方、暖房器具の安全対策を整理しました。</p>
-</a>
-
-<a href="fuyu-sanpo.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">季節のケア</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">犬の冬の散歩で気をつけたいこと｜寒さ・乾燥・道路の注意点</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">寒さのサインの見方、凍結路面や凍結防止剤への対策、乾燥時期の肉球ケアまで、冬の散歩の注意点を整理しました。</p>
-</a>
-
-<a href="hiyou.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">費用の目安</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">犬を飼うのにかかる費用｜初期費用と1年間の目安をまとめました</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">お迎え時の初期費用から、フード・医療費・トリミングなど1年間のランニングコストまで。犬種やサイズで変わる費用の目安を解説します。</p>
-</a>
-
-<a href="hoken.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">ペット保険</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">ペット保険の選び方｜補償割合・限度額・待機期間の比較ポイント</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">「どれを選べばいいかわからない」という人のために、保険料以外に見るべき5つの比較ポイントを整理しました。</p>
-</a>
-
-<a href="food.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">ごはん</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">ドッグフードの選び方｜年齢・体格別と原材料表示の見方</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">総合栄養食とは何か、パッケージのどこを見ればいいのか。ライフステージに合ったフード選びの基本を解説します。</p>
-</a>
-
-<a href="junbi.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">お迎え準備</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">子犬お迎え準備リスト｜最初にそろえるもの・後でいいもの</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">ケージ、トイレ、フードなど、子犬を迎える前に必要なグッズを仕分けしました。買いすぎを防ぐチェックリストです。</p>
-</a>
-
-<a href="bosai.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">防災</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">犬との防災・避難準備｜同行避難の備蓄とマイクロチップ・迷子対策</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">災害時に犬と一緒に避難するために、日頃から備えておくものと、迷子対策の基本をまとめました。</p>
-</a>
-
-<a href="hoken-hikaku.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">ペット保険</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">ペット保険の比較を深掘り｜免責金額・補償範囲・更新後の保険料の見方</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">補償割合だけでは比べられない、免責金額や通院・入院・手術ごとの補償範囲、シニア期の保険料の上がり方、病気ごとの待機期間を掘り下げます。</p>
-</a>
-
-<a href="hoken-taiki.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">ペット保険</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">ペット保険の待機期間と加入年齢｜免責期間の考え方とシニアの注意点</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">加入してすぐは補償されない「待機期間」の仕組みと、病気・ケガでの違い、新規加入できる年齢の上限、シニア犬が加入するときの注意点を整理しました。</p>
-</a>
-
-<a href="senior.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">シニア犬</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">シニア犬との暮らし｜7歳以上で増える費用と、今からできる準備</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">健診や介護で増えていく費用の目安、介護用品と住まいのバリアフリー、かかりつけ医との付き合い方をまとめました。</p>
-</a>
-
-<a href="food-kirikae.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">ごはん</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">ドッグフードの切り替え方と注意点｜7〜10日かけて少しずつ混ぜる手順</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">急に変えるとお腹を壊しやすいドッグフード。割合を増やしていく手順、便の状態の見方、合わないサインと受診の目安を解説します。</p>
-</a>
-
-<a href="wakuchin.html" class="block bg-white rounded-2xl shadow-sm border border-emerald-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-emerald-700 bg-emerald-50 inline-block px-2 py-1 rounded">健康と予防</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">犬のワクチン接種スケジュール｜種類・回数の考え方と費用の目安</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">法律で義務の狂犬病予防注射と任意の混合ワクチンの違い、子犬は複数回・成犬は年1回が目安とされる進め方、費用の目安と接種前後の注意点を解説します。</p>
-</a>
-
+<div class="theme-box">
+<div class="month"><p class="m">12月</p><p class="y">今月のテーマ</p></div>
+<div>
+<h2>冬の室内と散歩の見直し</h2>
+<p>寒くなる季節は、室内の温度・湿度と散歩の工夫を見直すタイミングです。冬の部屋づくりの目安をまとめました。</p>
+</div>
+<a href="fuyu-heya.html" class="btn">読む →</a>
 </div>
 
-<section class="mt-12 bg-white rounded-2xl border border-emerald-100 p-6">
-<h2 class="font-bold text-lg">このサイトについて</h2>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">「わんこ暮らし編集部」が運営する、犬との暮らしのお金と備えに関する情報サイトです。費用や制度の情報は一般的な目安として記載しています。犬の健康や病気に関することは個体差が大きいため、最終的にはかかりつけの獣医師にご相談ください。</p>
+<div class="section-head" id="categories"><h2>カテゴリから探す</h2><span class="sub">テーマ別に記事を探せます</span></div>
+<div class="cat-grid">
+<a href="fuyu-heya.html"><span class="cat-name">季節のケア</span><span class="cat-desc">犬の冬の室内環境｜温度・湿度・乾燥対策の目安</span></a><a href="hiyou.html"><span class="cat-name">費用の目安</span><span class="cat-desc">犬を飼うのにかかる費用｜初期費用と1年間の目安をまとめました</span></a><a href="hoken.html"><span class="cat-name">ペット保険</span><span class="cat-desc">ペット保険の選び方｜補償割合・限度額・待機期間の比較ポイント</span></a><a href="food.html"><span class="cat-name">ごはん</span><span class="cat-desc">ドッグフードの選び方｜年齢・体格別と原材料表示の見方</span></a><a href="junbi.html"><span class="cat-name">お迎え準備</span><span class="cat-desc">子犬お迎え準備リスト｜最初にそろえるもの・後でいいもの</span></a><a href="bosai.html"><span class="cat-name">防災</span><span class="cat-desc">犬との防災・避難準備｜同行避難の備蓄とマイクロチップ・迷子対策</span></a>
+</div>
+<div class="memo" style="margin-top:3rem;">
+<p class="memo-label">編集部のメモ</p>
+<p>「わんこと暮らしナビ」を書くときに心がけたのは、方法を勧める前に、まず確認すべきポイントを先に並べることです。合う・合わないの判断材料になれば幸いです。</p>
+<p class="sign">─ わんこ暮らし編集部</p>
+</div>
+<div class="section-head" id="articles"><h2>記事一覧</h2><span class="sub">全12本</span></div>
+<div class="post-list">
+<a href="fuyu-heya.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/3860313/pexels-photo-3860313.jpeg?auto=compress&cs=tinysrgb&w=400" alt="犬の冬の室内環境｜温度・湿度・乾燥対策の目安のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.29</span><span class="p-cat">季節のケア</span></span>
+<h3>犬の冬の室内環境｜温度・湿度・乾燥対策の目安</h3>
+<p class="p-ex">暖房で崩れやすい温度と湿度のバランス。目安の数字と犬の様子の見方、暖房器具の安全対策を整理しました。</p></span>
+</a><a href="fuyu-sanpo.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/10361796/pexels-photo-10361796.jpeg?auto=compress&cs=tinysrgb&w=400" alt="犬の冬の散歩で気をつけたいこと｜寒さ・乾燥・道路の注意点のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.27</span><span class="p-cat">季節のケア</span></span>
+<h3>犬の冬の散歩で気をつけたいこと｜寒さ・乾燥・道路の注意点</h3>
+<p class="p-ex">寒さのサインの見方、凍結路面や凍結防止剤への対策、乾燥時期の肉球ケアまで、冬の散歩の注意点を整理しました。</p></span>
+</a><a href="hiyou.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5047575/pexels-photo-5047575.jpeg?auto=compress&cs=tinysrgb&w=400" alt="犬を飼うのにかかる費用｜初期費用と1年間の目安をまとめましたのイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">費用の目安</span></span>
+<h3>犬を飼うのにかかる費用｜初期費用と1年間の目安をまとめました</h3>
+<p class="p-ex">お迎え時の初期費用から、フード・医療費・トリミングなど1年間のランニングコストまで。犬種やサイズで変わる費用の目安を解説します。</p></span>
+</a><a href="hoken.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/7282446/pexels-photo-7282446.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ペット保険の選び方｜補償割合・限度額・待機期間の比較ポイントのイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">ペット保険</span></span>
+<h3>ペット保険の選び方｜補償割合・限度額・待機期間の比較ポイント</h3>
+<p class="p-ex">「どれを選べばいいかわからない」という人のために、保険料以外に見るべき5つの比較ポイントを整理しました。</p></span>
+</a><a href="food.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5482828/pexels-photo-5482828.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ドッグフードの選び方｜年齢・体格別と原材料表示の見方のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">ごはん</span></span>
+<h3>ドッグフードの選び方｜年齢・体格別と原材料表示の見方</h3>
+<p class="p-ex">総合栄養食とは何か、パッケージのどこを見ればいいのか。ライフステージに合ったフード選びの基本を解説します。</p></span>
+</a><a href="junbi.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5047575/pexels-photo-5047575.jpeg?auto=compress&cs=tinysrgb&w=400" alt="子犬お迎え準備リスト｜最初にそろえるもの・後でいいもののイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">お迎え準備</span></span>
+<h3>子犬お迎え準備リスト｜最初にそろえるもの・後でいいもの</h3>
+<p class="p-ex">ケージ、トイレ、フードなど、子犬を迎える前に必要なグッズを仕分けしました。買いすぎを防ぐチェックリストです。</p></span>
+</a><a href="bosai.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5942740/pexels-photo-5942740.jpeg?auto=compress&cs=tinysrgb&w=400" alt="犬との防災・避難準備｜同行避難の備蓄とマイクロチップ・迷子対策のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">防災</span></span>
+<h3>犬との防災・避難準備｜同行避難の備蓄とマイクロチップ・迷子対策</h3>
+<p class="p-ex">災害時に犬と一緒に避難するために、日頃から備えておくものと、迷子対策の基本をまとめました。</p></span>
+</a><a href="hoken-hikaku.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5255219/pexels-photo-5255219.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ペット保険の比較を深掘り｜免責金額・補償範囲・更新後の保険料の見方のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">ペット保険</span></span>
+<h3>ペット保険の比較を深掘り｜免責金額・補償範囲・更新後の保険料の見方</h3>
+<p class="p-ex">補償割合だけでは比べられない、免責金額や通院・入院・手術ごとの補償範囲、シニア期の保険料の上がり方、病気ごとの待機期間を掘り下げます。</p></span>
+</a><a href="hoken-taiki.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/4680382/pexels-photo-4680382.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ペット保険の待機期間と加入年齢｜免責期間の考え方とシニアの注意点のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">ペット保険</span></span>
+<h3>ペット保険の待機期間と加入年齢｜免責期間の考え方とシニアの注意点</h3>
+<p class="p-ex">加入してすぐは補償されない「待機期間」の仕組みと、病気・ケガでの違い、新規加入できる年齢の上限、シニア犬が加入するときの注意点を整理しました。</p></span>
+</a><a href="senior.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/1714454/pexels-photo-1714454.jpeg?auto=compress&cs=tinysrgb&w=400" alt="シニア犬との暮らし｜7歳以上で増える費用と、今からできる準備のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">シニア犬</span></span>
+<h3>シニア犬との暮らし｜7歳以上で増える費用と、今からできる準備</h3>
+<p class="p-ex">健診や介護で増えていく費用の目安、介護用品と住まいのバリアフリー、かかりつけ医との付き合い方をまとめました。</p></span>
+</a><a href="food-kirikae.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/6568950/pexels-photo-6568950.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ドッグフードの切り替え方と注意点｜7〜10日かけて少しずつ混ぜる手順のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">ごはん</span></span>
+<h3>ドッグフードの切り替え方と注意点｜7〜10日かけて少しずつ混ぜる手順</h3>
+<p class="p-ex">急に変えるとお腹を壊しやすいドッグフード。割合を増やしていく手順、便の状態の見方、合わないサインと受診の目安を解説します。</p></span>
+</a><a href="wakuchin.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5255219/pexels-photo-5255219.jpeg?auto=compress&cs=tinysrgb&w=400" alt="犬のワクチン接種スケジュール｜種類・回数の考え方と費用の目安のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">健康と予防</span></span>
+<h3>犬のワクチン接種スケジュール｜種類・回数の考え方と費用の目安</h3>
+<p class="p-ex">法律で義務の狂犬病予防注射と任意の混合ワクチンの違い、子犬は複数回・成犬は年1回が目安とされる進め方、費用の目安と接種前後の注意点を解説します。</p></span>
+</a>
+</div>
+<section class="panel">
+<h2>このサイトについて</h2>
+<p>「わんこ暮らし編集部」が運営する、犬との暮らしのお金と備えに関する情報サイトです。費用や制度の情報は一般的な目安として記載しています。犬の健康や病気に関することは個体差が大きいため、最終的にはかかりつけの獣医師にご相談ください。</p>
 </section>
-<section class="mt-12 bg-white rounded-2xl border border-stone-200 p-6">
-<h2 class="font-bold text-base">おすすめのサービス（PR）</h2>
+<section class="panel">
+<h2>おすすめのサービス（PR）</h2>
 <p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BXV136+5FPU+5YRHE" rel="nofollow">ペットフードのアカナ・オリジン</a>
-<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGUDO+BXV136+5FPU+5YRHE" alt=""></p>
-<div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BXV136+5FPU+60H7L" rel="nofollow">
-<img border="0" width="300" height="250" alt="" src="https://www21.a8.net/svt/bgt?aid=261126348722&wid=003&eno=01&mid=s00000025365001010000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGUDO+BXV136+5FPU+60H7L" alt=""></div>
-<p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+C0U742+5GX6+BWVTE" rel="nofollow">国産・無添加素材を使ったヒロミ家のドッグフード F//H FOOD</a>
-<img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGUDO+C0U742+5GX6+BWVTE" alt=""></p>
-<div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+C0U742+5GX6+BXIYP" rel="nofollow">
-<img border="0" width="300" height="250" alt="" src="https://www20.a8.net/svt/bgt?aid=261126348727&wid=003&eno=01&mid=s00000025521002004000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGUDO+C0U742+5GX6+BXIYP" alt=""></div>
-<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5928791&p_id=7748&pc_id=22462&pl_id=96575" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>ドッグフード工房の定期便をチェックする</a><img src="//i.moshimo.com/af/i/impression?a_id=5928791&p_id=7748&pc_id=22462&pl_id=96575" width="1" height="1" style="border:none;" loading="lazy"></p>
+<img alt="" border="0" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGUDO+BXV136+5FPU+5YRHE" width="1"/></p><div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BXV136+5FPU+60H7L" rel="nofollow">
+<img alt="" border="0" height="250" src="https://www21.a8.net/svt/bgt?aid=261126348722&wid=003&eno=01&mid=s00000025365001010000&mc=1" width="300"/></a>
+<img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGUDO+BXV136+5FPU+60H7L" width="1"/></div><p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+C0U742+5GX6+BWVTE" rel="nofollow">国産・無添加素材を使ったヒロミ家のドッグフード F//H FOOD</a>
+<img alt="" border="0" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGUDO+C0U742+5GX6+BWVTE" width="1"/></p><div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+C0U742+5GX6+BXIYP" rel="nofollow">
+<img alt="" border="0" height="250" src="https://www20.a8.net/svt/bgt?aid=261126348727&wid=003&eno=01&mid=s00000025521002004000&mc=1" width="300"/></a>
+<img alt="" border="0" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGUDO+C0U742+5GX6+BXIYP" width="1"/></div><p style="text-align:center;margin:16px 0 4px;"><a attributionsrc="" href="//af.moshimo.com/af/c/click?a_id=5928791&p_id=7748&pc_id=22462&pl_id=96575" referrerpolicy="no-referrer-when-downgrade" rel="nofollow">ドッグフード工房の定期便をチェックする</a><img height="1" loading="lazy" src="//i.moshimo.com/af/i/impression?a_id=5928791&p_id=7748&pc_id=22462&pl_id=96575" style="border:none;" width="1"/></p>
 </section>
-<section class="mt-12 bg-white rounded-2xl border border-emerald-100 p-6">
-<h2 class="font-bold text-base">omni-laboの関連サイト</h2>
-<p class="text-xs text-stone-500 mt-3 leading-loose"><a href="https://omni-labo.github.io/kosodate-navi/" class="underline">子育てのお金と手続きナビ</a> ｜ <a href="https://omni-labo.github.io/kakei-navi/" class="underline">家計見直しナビ</a> ｜ <a href="https://omni-labo.github.io/ryoko-navi/" class="underline">子連れ家族旅行ナビ</a> ｜ <a href="https://omni-labo.github.io/jitan-navi/" class="underline">時短家電ナビ</a> ｜ <a href="https://omni-labo.github.io/kyoiku-navi/" class="underline">子どもの習い事ナビ</a> ｜ <a href="https://omni-labo.github.io/camp-navi/" class="underline">家族キャンプ入門ナビ</a> ｜ <a href="https://omni-labo.github.io/work-navi/" class="underline">在宅ワーク環境ナビ</a> ｜ <a href="https://omni-labo.github.io/takushoku-navi/" class="underline">宅食・健康ごはんナビ</a> ｜ <a href="https://omni-labo.github.io/car-navi/" class="underline">カー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/baby-navi/" class="underline">ベビー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/hikkoshi-navi/" class="underline">引越し・新生活ナビ</a> ｜ <a href="https://omni-labo.github.io/biyou-navi/" class="underline">スキンケア入門ナビ</a> ｜ <a href="https://omni-labo.github.io/fitness-navi/" class="underline">おうちフィットネスナビ</a> ｜ <a href="https://omni-labo.github.io/engei-navi/" class="underline">ガーデニング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/diy-navi/" class="underline">DIY入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tsuri-navi/" class="underline">釣り入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tozan-navi/" class="underline">登山・ハイキング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/bosai-navi/" class="underline">防災グッズナビ</a> ｜ <a href="https://omni-labo.github.io/gift-navi/" class="underline">ギフト選びナビ</a></p>
-<p class="text-xs text-stone-500 mt-3 leading-loose">ブログ・noteでも発信しています：<a href="https://inu-kyodai.hatenablog.com/" class="underline">犬ときょうだいの日常（はてなブログ）</a> ｜ <a href="https://note.com/omnilabo" class="underline">子育てマネー編集部（note）</a></p>
-
+<section class="panel">
+<h2>omni-laboの関連サイト</h2>
+<div class="sisters"><p><a href="https://omni-labo.github.io/kosodate-navi/">子育てのお金と手続きナビ</a> ｜ <a href="https://omni-labo.github.io/kakei-navi/">家計見直しナビ</a> ｜ <a href="https://omni-labo.github.io/ryoko-navi/">子連れ家族旅行ナビ</a> ｜ <a href="https://omni-labo.github.io/jitan-navi/">時短家電ナビ</a> ｜ <a href="https://omni-labo.github.io/kyoiku-navi/">子どもの習い事ナビ</a> ｜ <a href="https://omni-labo.github.io/camp-navi/">家族キャンプ入門ナビ</a> ｜ <a href="https://omni-labo.github.io/work-navi/">在宅ワーク環境ナビ</a> ｜ <a href="https://omni-labo.github.io/takushoku-navi/">宅食・健康ごはんナビ</a> ｜ <a href="https://omni-labo.github.io/car-navi/">カー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/baby-navi/">ベビー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/hikkoshi-navi/">引越し・新生活ナビ</a> ｜ <a href="https://omni-labo.github.io/biyou-navi/">スキンケア入門ナビ</a> ｜ <a href="https://omni-labo.github.io/fitness-navi/">おうちフィットネスナビ</a> ｜ <a href="https://omni-labo.github.io/engei-navi/">ガーデニング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/diy-navi/">DIY入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tsuri-navi/">釣り入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tozan-navi/">登山・ハイキング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/bosai-navi/">防災グッズナビ</a> ｜ <a href="https://omni-labo.github.io/gift-navi/">ギフト選びナビ</a></p><p>ブログ・noteでも発信しています：<a href="https://inu-kyodai.hatenablog.com/">犬ときょうだいの日常（はてなブログ）</a> ｜ <a href="https://note.com/omnilabo">子育てマネー編集部（note）</a></p></div>
 </section>
 </main>
-
-<footer class="bg-white border-t border-emerald-100">
-<div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-<p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-<p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-<p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-<p>© わんこ暮らし編集部</p>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">わんこと暮らし<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© わんこ暮らし編集部</p>
 </div>
 </footer>
-
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box && e.target.tagName!=='A'){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
