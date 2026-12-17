@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>犬の年齢換算＋生涯費用の目安計算｜人間でいうと何歳？毎月の支出から生涯総額を試算｜わんこと暮らしナビ</title>
+<meta name="description" content="犬の年齢と体の大きさから人間換算の年齢を表示し、毎月の支出と想定寿命から生涯費用・残りの費用の目安を計算する無料ツールです。入力内容はブラウザ内だけで処理され、送信・保存はされません。">
+<link rel="canonical" href="https://omni-labo.github.io/inu-navi/tools/dog-age-cost/">
+<meta property="og:title" content="犬の年齢換算＋生涯費用の目安計算｜人間でいうと何歳？毎月の支出から生涯総額を試算｜わんこと暮らしナビ">
+<meta property="og:description" content="犬の年齢と体の大きさから人間換算の年齢を表示し、毎月の支出と想定寿命から生涯費用・残りの費用の目安を計算する無料ツールです。入力内容はブラウザ内だけで処理され、送信・保存はされません。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://omni-labo.github.io/inu-navi/tools/dog-age-cost/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--paper:#FAF5EC;
+--paper-deep:#F1E8D6;
+--ink:#2C2620;
+--ink-soft:#57534A;
+--ink-faint:#8A8578;
+--red:#86592F;
+--red-deep:#6E4523;
+--line:#E2D4BA;
+--line-dark:#2C2620;
+--card:#FFFDF8;
+--serif:"Shippori Mincho","Hiragino Mincho ProN",serif;
+--sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+font-family:var(--sans);
+background:var(--paper);
+color:var(--ink);
+font-size:16px;
+line-height:1.8;
+-webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--red);color:#fff;}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem;}
+
+/* ---------- ヘッダー ---------- */
+.site-head{border-bottom:2px solid var(--line-dark);background:var(--paper);}
+.site-head-in{max-width:46rem;margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.15rem;letter-spacing:.04em;text-decoration:none;color:var(--ink);white-space:nowrap;}
+.logo.accent{color:var(--red);}
+.logo small{display:block;font-family:var(--sans);font-weight:500;font-size:.6rem;letter-spacing:.28em;color:var(--ink-faint);margin-top:.1rem;}
+.head-link{font-size:.82rem;font-weight:500;color:var(--ink-soft);text-decoration:none;border-bottom:2px solid transparent;}
+.head-link:hover{color:var(--red);border-bottom-color:var(--red);}
+
+/* ---------- ヒーロー ---------- */
+.hero{padding:2.2rem 0 1.2rem;text-align:center;}
+.hero.kicker{font-size:.72rem;letter-spacing:.3em;color:var(--red);font-weight:700;}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.35;letter-spacing:.03em;margin:.7rem 0.8rem;}
+.hero p{color:var(--ink-soft);font-size:.95rem;max-width:34rem;margin:0 auto;}
+
+/* ---------- 入力カード ---------- */
+.tool-card{
+background:var(--card);
+border:1.5px solid var(--line-dark);
+border-radius:14px;
+padding:1.6rem 1.4rem;
+margin:1.6rem 0 1rem;
+box-shadow:0 4px 0 var(--paper-deep);
+}
+.tool-card label.field-label{display:block;font-weight:700;font-size:.92rem;margin-bottom:.5rem;}
+.num-field{margin-bottom:1.1rem;}
+.num-field input{
+width:100%;
+font-family:var(--sans);font-size:1.05rem;color:var(--ink);
+border:1.5px solid var(--line);border-radius:10px;padding:.6rem.8rem;background:#fff;
+}
+.num-field input:focus{outline:2px solid var(--red);outline-offset:1px;border-color:var(--red);}
+.num-field.unit-note{font-size:.78rem;color:var(--ink-faint);margin-top:.25rem;}
+.mode-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.mode-row label{
+flex:1;min-width:9.5rem;cursor:pointer;
+border:1.5px solid var(--line);border-radius:10px;padding:.55rem.7rem;
+font-size:.88rem;font-weight:600;color:var(--ink-soft);background:#fff;
+transition:all.15s;line-height:1.6;
+}
+.mode-row label.lv-note{display:block;font-size:.74rem;font-weight:500;color:var(--ink-faint);}
+.mode-row input{position:absolute;opacity:0;pointer-events:none;}
+.mode-row label:has(input:checked){border-color:var(--red);color:var(--red-deep);background:var(--paper-deep);}
+.mode-row label:has(input:checked).lv-note{color:var(--ink-soft);}
+.btn{
+font-family:var(--sans);font-weight:700;font-size:1rem;cursor:pointer;
+background:var(--red);color:#fff;border:none;border-radius:10px;padding:.65rem 1.6rem;
+transition:background.15s;width:100%;
+}
+.btn:hover{background:var(--red-deep);}
+.btn-sub{
+background:#fff;color:var(--ink-soft);border:1.5px solid var(--line);
+font-size:.88rem;padding:.5rem 1.1rem;border-radius:999px;cursor:pointer;font-weight:600;font-family:var(--sans);
+}
+.btn-sub:hover{border-color:var(--red);color:var(--red-deep);}
+.form-error{display:none;color:var(--red-deep);font-size:.88rem;font-weight:600;margin-top:.7rem;}
+.privacy-note{margin-top:1rem;font-size:.8rem;color:var(--ink-faint);background:var(--paper);border:1px dashed var(--line);border-radius:8px;padding:.55rem.8rem;}
+
+/* ---------- 結果 ---------- */
+.result-head{display:none;margin:2rem 0.4rem;}
+.result-head h2{font-family:var(--serif);font-size:1.35rem;font-weight:900;letter-spacing:.03em;}
+.result-head p{color:var(--ink-soft);font-size:.9rem;margin-top:.3rem;}
+.result-actions{display:none;margin:.8rem 0 0;}
+.result-grid{margin-top:1.2rem;display:flex;flex-direction:column;gap:1rem;}
+.item{
+background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);
+border-radius:10px;padding:1.1rem 1.2rem;
+}
+.item-head{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.chip{font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:.12rem.6rem;border-radius:999px;background:var(--paper-deep);color:var(--ink-soft);}
+.item h3{font-family:var(--serif);font-size:1.12rem;font-weight:900;margin:.45rem 0.2rem;}
+.item.big{font-weight:700;font-size:1.25rem;}
+.item.big.num{font-size:1.8rem;color:var(--red-deep);font-family:var(--serif);}
+.item.formula{font-size:.86rem;color:var(--ink-soft);margin-top:.15rem;}
+.item.note{font-size:.88rem;color:var(--ink-soft);margin-top:.45rem;}
+.sum-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8rem;margin-top:.6rem;}
+.sum-cell{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.7rem.8rem;text-align:center;}
+.sum-cell.cap{font-size:.75rem;font-weight:700;color:var(--ink-soft);letter-spacing:.05em;}
+.sum-cell.val{font-family:var(--serif);font-weight:900;font-size:1.3rem;color:var(--red-deep);}
+.sum-cell.val small{font-size:.8rem;}
+table.detail{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:.5rem;}
+table.detail th,table.detail td{border-bottom:1px solid var(--line);padding:.45rem.4rem;text-align:left;vertical-align:top;}
+table.detail th{font-size:.78rem;color:var(--ink-soft);letter-spacing:.04em;}
+table.detail td.amount,table.detail th.amount{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+
+/* ---------- PR ---------- */
+.pr-box{
+margin:2.2rem 0 0;background:var(--paper-deep);border:1px dashed var(--line-dark);
+padding:1.3rem 1.4rem;text-align:center;
+}
+.pr-box h2{font-family:var(--serif);font-size:1rem;font-weight:900;}
+.pr-box p{font-size:.83rem;color:var(--ink-soft);margin:.35rem 0 0;line-height:1.8;}
+
+/* ---------- 関連リンク・注意書き・フッター ---------- */
+.related{margin:2.2rem 0 0;}
+.related h2{font-family:var(--serif);font-size:1.1rem;font-weight:900;margin-bottom:.6rem;}
+.related ul{list-style:none;}
+.related li{border-bottom:1px solid var(--line);}
+.related a{display:block;padding:.65rem.2rem;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink);}
+.related a:hover{color:var(--red);}
+.related.arr{color:var(--red);margin-left:.4rem;}
+.disclaimer{
+margin:2.2rem 0;background:var(--paper-deep);border-radius:10px;padding:1.1rem 1.2rem;
+font-size:.84rem;color:var(--ink-soft);
+}
+.disclaimer h2{font-size:.95rem;font-family:var(--serif);color:var(--ink);margin-bottom:.4rem;}
+.disclaimer ul{padding-left:1.2rem;}
+.site-foot{border-top:1px solid var(--line);margin-top:2.6rem;padding:1.4rem 0 2.2rem;text-align:center;font-size:.82rem;color:var(--ink-faint);}
+.site-foot a{color:var(--ink-soft);font-weight:600;text-decoration:none;}
+.site-foot a:hover{color:var(--red);}
+
+@media (max-width:640px){
+.tool-card{padding:1.3rem 1rem;}
+.sum-grid{grid-template-columns:1fr;}
+.item{padding:1rem;}
+}
+@media print{
+.tool-card,.result-actions,.site-head,.hero p,.pr-box{display:none;}
+body{background:#fff;}
+.item{break-inside:avoid;border:1px solid #ccc;}
+}
+
+select{width:100%;font-family:var(--sans);font-size:1.05rem;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:.6rem .8rem;background:#fff;}
+</style>
+</head>
+<body>
+
+<header class="site-head"><div class="site-head-in">
+<a class="logo" href="../../">わんこと暮らし<span class="accent">ナビ</span><small>FREE TOOL</small></a>
+<a class="head-link" href="../../">記事一覧へ</a></div></header>
+<main class="wrap">
+<section class="hero"><p class="kicker">FREE TOOL</p>
+<h1>犬の年齢換算＋<br>生涯費用の目安計算</h1>
+<p>犬の年齢と体の大きさから「人間でいうと何歳くらいか」を換算し、あわせて毎月の支出と想定寿命から生涯費用・残りの費用の目安を計算します。</p></section>
+
+<section class="tool-card" aria-label="入力フォーム">
+<div class="num-field"><label class="field-label" for="years">犬の年齢（歳）</label>
+<input type="number" id="years" min="0" max="25" step="1" value="3" inputmode="numeric"></div>
+<div class="num-field"><label class="field-label" for="months">追加の月数（か月）</label>
+<input type="number" id="months" min="0" max="11" step="1" value="0" inputmode="numeric">
+<p class="unit-note">例：3歳6か月なら「3」と「6」を入れてください。</p></div>
+<span class="field-label" id="size-label">体の大きさ（成犬時）</span>
+<div class="mode-row" role="radiogroup" aria-labelledby="size-label">
+<label><input type="radio" name="size" value="small" checked>小〜中型犬<span class="lv-note">環境省の換算式の区分</span></label>
+<label><input type="radio" name="size" value="large">大型犬<span class="lv-note">小〜中型より早く年をとる区分</span></label>
+</div>
+<div class="num-field"><label class="field-label" for="monthly">毎月の支出の目安（円）</label>
+<input type="number" id="monthly" min="0" max="200000" step="500" value="15606" inputmode="numeric">
+<p class="unit-note">初期値は一般社団法人ペットフード協会「2024年 全国犬猫飼育実態調査」の小型犬の1か月の支出平均15,606円です。フード・医療・ケア用品などを含めた、ご家庭の実額に置き換えてください。</p></div>
+<div class="num-field"><label class="field-label" for="lifespan">想定する寿命（年）</label>
+<input type="number" id="lifespan" min="1" max="30" step="0.5" value="15" inputmode="decimal">
+<p class="unit-note">同調査の平均寿命は超小型犬15.13歳・小型犬14.78歳・中型・大型犬14.37歳でした。あくまで平均であり、個体差があります。</p></div>
+<div class="num-field"><label class="field-label" for="initial">お迎え時の初期費用（円・任意）</label>
+<input type="number" id="initial" min="0" max="2000000" step="1000" value="0" inputmode="numeric">
+<p class="unit-note">生体価格・譲渡費用、最初のグッズ、最初の動物病院費用など。分からなければ0のままで構いません。</p></div>
+<button type="button" class="btn" id="calc">年齢と費用を計算する</button>
+<p class="form-error" id="form-error">年齢は0歳0か月〜25歳11か月、毎月の支出は0〜200,000円、寿命は1〜30年の範囲で入力してください。</p>
+<p class="privacy-note">入力内容は、お使いのブラウザの中だけで計算に使われます。サーバーへの送信や保存は一切行いません。</p>
+</section>
+
+<section aria-live="polite">
+<div class="result-head" id="result-head"><h2>計算結果</h2><p id="result-sub"></p></div>
+<div class="result-grid" id="result-grid"></div>
+<div class="result-actions" id="result-actions"><button type="button" class="btn-sub" id="print-btn">この結果を印刷する</button></div>
+</section>
+
+<section class="pr-box"><h2>毎月の支出を見直すなら（PR）</h2>
+<p>生涯費用の大半は、フード・日用品・ケア用品といった毎月の支出の積み重ねです。価格や内容量を比べる入口としてご利用ください。</p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5926948&p_id=170&pc_id=185&pl_id=4064" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>Amazonで犬との暮らしのグッズを探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5926948&p_id=170&pc_id=185&pl_id=4064" width="1" height="1" style="border:none;" loading="lazy"></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://af.moshimo.com/af/c/click?a_id=5925204&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%89%E3%83%83%E3%82%B0%E3%83%95%E3%83%BC%E3%83%89%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>楽天市場でドッグフードを探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5925204&p_id=54&pc_id=54&pl_id=616" width="1" height="1" style="border:none;" loading="lazy"></p>
+</section>
+
+<nav class="related"><h2>あわせて読みたい</h2><ul>
+<li><a href="../../hiyou.html">犬を飼うのにかかる費用｜初期費用と1年間の目安<span class="arr">→</span></a></li>
+<li><a href="../../hoken.html">ペット保険の選び方｜補償割合・支払限度額・待機期間の比較ポイント<span class="arr">→</span></a></li>
+<li><a href="../../senior.html">シニア犬の暮らしとケアの考え方<span class="arr">→</span></a></li>
+<li><a href="../../kenko-shindan.html">犬の健康診断の内容と受ける頻度の目安<span class="arr">→</span></a></li>
+</ul></nav>
+
+<section class="disclaimer"><h2>ご利用にあたって・出典</h2><ul>
+<li>年齢換算は環境省「飼い主のためのペットフード・ガイドライン」に示された目安式（小〜中型犬：人の年齢＝24＋（年齢−2）×4、大型犬：人の年齢＝12＋（年齢−1）×7。1歳は小〜中型で15歳、大型で12歳）をもとに、2歳未満・1歳未満は比例で補間しています。</li>
+<li>毎月の支出・平均寿命の初期値は、一般社団法人ペットフード協会「2024年 全国犬猫飼育実態調査」の平均値です。同調査で年齢ごとの平均支出を平均寿命（犬14.90歳）まで足し上げた生涯必要経費は2,711,875円とされています。</li>
+<li>このツールは一般的な目安の計算であり、獣医療上の判断ではありません。健康状態やケアの方針は、かかりつけの獣医師にご相談ください。</li>
+<li>実際の費用は犬種・体格・健康状態・地域・利用する店舗や動物病院によって大きく変わります。病気やケガの治療費は含まれていない場合があります。</li>
+</ul></section>
+</main>
+<footer class="site-foot">
+<p><a href="../../">わんこと暮らしナビ</a> の無料ツールです</p>
+<p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
+<p style="margin-top:.6rem;">© わんこ暮らし編集部</p></footer>
+<script>
+'use strict';
+function humanAge(age,size){
+  if(size==='large'){ return age<=1 ? 12*age : 12+(age-1)*7; }
+  if(age<=1) return 15*age;
+  if(age<=2) return 15+(age-1)*9;
+  return 24+(age-2)*4;
+}
+function stage(h){
+  if(h<13) return '子犬期';
+  if(h<20) return '若年期';
+  if(h<45) return '成犬期';
+  if(h<65) return '中高年期';
+  return 'シニア期';
+}
+function yen(n){ return Math.round(n).toLocaleString('ja-JP')+'円'; }
+function calc(){
+  var y=parseFloat(document.getElementById('years').value);
+  var m=parseFloat(document.getElementById('months').value);
+  var monthly=parseFloat(document.getElementById('monthly').value);
+  var life=parseFloat(document.getElementById('lifespan').value);
+  var initial=parseFloat(document.getElementById('initial').value)||0;
+  var size=document.querySelector('input[name="size"]:checked').value;
+  var err=document.getElementById('form-error');
+  var age=y+m/12;
+  if(isNaN(y)||isNaN(m)||y<0||y>25||m<0||m>11||isNaN(monthly)||monthly<0||monthly>200000||isNaN(life)||life<1||life>30||initial<0){
+    err.style.display='block'; return;
+  }
+  err.style.display='none';
+  var h=humanAge(age,size);
+  var lifetime=initial+monthly*12*life;
+  var remainYears=Math.max(0,life-age);
+  var remain=monthly*12*remainYears;
+  var sizeLabel=size==='large'?'大型犬':'小〜中型犬';
+  document.getElementById('result-head').style.display='block';
+  document.getElementById('result-actions').style.display='block';
+  document.getElementById('result-sub').textContent=sizeLabel+'・'+y+'歳'+m+'か月の場合の目安です。';
+  document.getElementById('result-grid').innerHTML=
+    '<article class="item"><div class="item-head"><span class="chip">年齢換算</span></div>'
+    +'<h3>人間でいうと約 '+Math.round(h)+' 歳</h3>'
+    +'<p class="big"><span class="num">'+Math.round(h)+'</span> 歳くらい</p>'
+    +'<p class="formula">ライフステージの目安：'+stage(h)+'（環境省の換算式による）</p>'
+    +'<p class="note">「犬の1年＝人間の7年」という単純な掛け算ではなく、最初の1〜2年で急速に成長し、その後は体の大きさで年のとり方が変わる、という考え方で換算しています。</p></article>'
+    +'<article class="item"><div class="item-head"><span class="chip">生涯費用の目安</span></div>'
+    +'<h3>想定寿命 '+life+' 年までの合計</h3>'
+    +'<p class="big"><span class="num">'+yen(lifetime)+'</span></p>'
+    +'<p class="formula">計算式：初期費用 '+yen(initial)+' ＋ 月 '+yen(monthly)+' × 12か月 × '+life+' 年</p>'
+    +'<div class="sum-grid">'
+    +'<div class="sum-cell"><p class="cap">1年あたり</p><p class="val">'+yen(monthly*12)+'</p></div>'
+    +'<div class="sum-cell"><p class="cap">これからの残り（約'+remainYears.toFixed(1)+'年）</p><p class="val">'+yen(remain)+'</p></div>'
+    +'<div class="sum-cell"><p class="cap">月あたり積立の目安</p><p class="val">'+yen(monthly)+'</p></div>'
+    +'</div>'
+    +'<p class="note">参考：ペットフード協会の2024年調査で算出された犬の生涯必要経費は約271万円（平均寿命14.90歳まで年齢別平均支出を合計）です。シニア期は医療費が増えやすいため、毎月の支出が一定という前提は控えめな見積もりになりがちです。</p></article>';
+  document.getElementById('result-head').scrollIntoView({behavior:'smooth',block:'start'});
+}
+document.getElementById('calc').addEventListener('click',calc);
+document.getElementById('print-btn').addEventListener('click',function(){window.print();});
+</script>
+
+</body>
+</html>
